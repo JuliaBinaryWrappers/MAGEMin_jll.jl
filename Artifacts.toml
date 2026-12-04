@@ -1,159 +1,159 @@
 [[MAGEMin]]
 arch = "aarch64"
-git-tree-sha1 = "7fc8c9128e133af30e587154d46bb77a4052a16e"
+git-tree-sha1 = "3cbbe51f2a196cdea2982a9c7b930dec5b834184"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[MAGEMin.download]]
-    sha256 = "44758b113038f29345b980d16d125500db6327b1732618d9638c033d2619fadb"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.aarch64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "5e8605c5b27d6acaf8942e00a069fecf52cc51ffa498ab0456129795dfb49d51"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.aarch64-apple-darwin-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "aarch64"
-git-tree-sha1 = "50e75c2c3a3b92e790a5860c9903b6aaf6bc8b82"
+git-tree-sha1 = "82aa57acd8ab51954a3a4a46de052c72d43b5713"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "a9c0b0c16b6cce34be5ed0ccc50f932f1ec34a476a10fadee5759b53b3f9e147"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.aarch64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "92cf09368f2c6e042b6f2d7d389c7b657ade06123a5b742132ab6fdc1a9afb67"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.aarch64-linux-gnu-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "aarch64"
-git-tree-sha1 = "ae37e88d210ccc68a3a7d1d7658bec318cc3e36b"
+git-tree-sha1 = "e92393d3eb4644fa838f3abfc71c7ffb3bad282a"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "fa17dae2e5ca75f73e208510c879446a23a7db71effacba20354e8196bfc3309"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.aarch64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "fd5d31065f419b2c46b9aa565bc595f182818e76c4c8ba4927208616bbac2adc"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.aarch64-linux-musl-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "2b210aa86cbbeabe457fb151af4dd7e1b97d9905"
+git-tree-sha1 = "28ecb93aa23c8d10f0f2b0f0febaab3b46c37da7"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "560e9f045fa011f34744a85e9829ed3a4f49135d9a4f925532063df613a1eef8"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "0b1f459b040e11a59816090d9fdaf6d161f58a17eb0ce9f5cf813f6febfb69e1"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "57784513ca485ff0437a8dce195128c0a18f1a8f"
+git-tree-sha1 = "11ba06febc8199130efdb18f7f5186ab51e9bb87"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "e49bd0ba24c7c6f782eeb2e64a19084c16ce75ab320f2b38cb06458ed3521f64"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.armv6l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "333fd96e9c7d7a625a5e1eaf7046a9f843b512c6fd73933500dd48144a5db5e3"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.armv6l-linux-musleabihf-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "c59420c3aa857a38932fcf3f5258b0bdb791227f"
+git-tree-sha1 = "2b70629ffe27a1190aa6dae4c2231353bae79223"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "a0475090bb2e6d6e1fbd939b000c4fd3977fc2489ba3800699db3ae0d21545f7"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "f96b795882e3a6019566167776a59977e99c7d921bb5bc3554e48e579a37d661"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "a14f39ceeb70571b4ec8238dc6929d39467cabc4"
+git-tree-sha1 = "5df9fe088dede3a09d261d597641718709b40506"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "23970723a89ebfc80cf2472445ff856da3d4d17fb7f803cf952dbf8411515450"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.armv7l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "d56ee903fab56a730173f84a5422c95daa0773a2ea5498ed2b930257991f2ca8"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.armv7l-linux-musleabihf-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "i686"
-git-tree-sha1 = "4d70c65e6860ee61756602f4e3dbff93b03a4a25"
+git-tree-sha1 = "907abcaffaee971ff6d1728cbe44c4b34ba45941"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "b8c78af717d1b84004444cea3e5d51bfb4da9177b80e7891be315690568c2c78"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.i686-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "704426e135271244e0f61f4f8ffc665a180deee444e28543b504d1aaa8d8ada7"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.i686-linux-gnu-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "i686"
-git-tree-sha1 = "1235c6c9c73762ab28832a5ff8e979db60e68294"
+git-tree-sha1 = "9e9c92031b679b5cdb1938800014e9c9e55a8cda"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "ad31f7382ac4ecb773058d1bdc79cbb10a1e7ac6613f936fe0df28e3fdbdeff0"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.i686-linux-musl-libgfortran5.tar.gz"
+    sha256 = "c7fc235a66a21f4b2e54ef4537176c1d465510da30f82fbdcbffaa528587817b"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.i686-linux-musl-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "i686"
-git-tree-sha1 = "77e64bf63cb985fd0db2b57aeb9fe6d7015f5b70"
+git-tree-sha1 = "ec93ceacfd68719ea0a4a6ffd14a686b4a2c2eaa"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[MAGEMin.download]]
-    sha256 = "ddcf5c9731a8c19f06080c150b5f440e897f322abfa801f6bf8c33ac43f326d0"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.i686-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "3709bd962a50f6b0ee3018c8e94bab2a0501c365fcb7ce258b2dfa63c3114ec1"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.i686-w64-mingw32-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "powerpc64le"
-git-tree-sha1 = "36a6c0981cf5d67445580d2db907d96624139ce5"
+git-tree-sha1 = "d77f4eb369d9cd78d8a87921e5eed0b244c78c3d"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "76965b48d6d4becb46f35d0f3851866665300b85b1c7e55e7af565decc279090"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.powerpc64le-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "1dfe02ae265065ac873b3d6112440f18174545026ec2a38c145b54e4f2baec5e"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.powerpc64le-linux-gnu-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "x86_64"
-git-tree-sha1 = "0821747c0ab66a0820b2378c72f82701b9512b7c"
+git-tree-sha1 = "df2c417f841d01570ba86fe4b62cc087783808d5"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[MAGEMin.download]]
-    sha256 = "2c5edb5b3d54c4ca2cd52616ec6b7cd3a3d2c75a1dea0595b5b71b25fc7806af"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.x86_64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "36beb0be00dda691fc3505fefadabc339a7f9d6d284e2e8aee4d63687702e9bf"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.x86_64-apple-darwin-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "x86_64"
-git-tree-sha1 = "8e949713be1d2431d5c9986da66611a5524d1ad5"
+git-tree-sha1 = "7c217caa124d6069a518acc47bd19439a77f98f9"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "c749c6e18b0a0cf1fce8c5e1bb2e0abcd847d496afe5fcc40c5e480b15c6df73"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.x86_64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "761e43934038e770995f7d623bd925bbc15a8b3f9e059eb37cfc12737f3bc73f"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.x86_64-linux-gnu-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "x86_64"
-git-tree-sha1 = "71d6b3572c89d7b3830b0c08bdfbcd5f8d4facf5"
+git-tree-sha1 = "a2d31839fad32b774df66928498ad7d74ba279a0"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MAGEMin.download]]
-    sha256 = "f3d6e0722206ec7e81163a8f2fe620e35d1b0cebadd68bfcfb5c8dec2f282c0f"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.x86_64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "4389d940706629a1e3f601d2d5d5c4fbcfc990f70c7ad5fce921dfe8cfd96b2f"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.x86_64-linux-musl-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "x86_64"
-git-tree-sha1 = "ba9d4eb21f847b76fd6c3e3e70aa9f90e6ea9b3d"
+git-tree-sha1 = "69f62f544aa901d2859a92f3aa0bbeffb5f85bdd"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 
     [[MAGEMin.download]]
-    sha256 = "9bda193ff73f1de3be584fff8f522083651c1cc5c249bc9ce8f466a35a140ae9"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.x86_64-unknown-freebsd-libgfortran5.tar.gz"
+    sha256 = "13013b858304446636279b854fa8264d885d1bbfa2014f87813c9c8dbca397a5"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.x86_64-unknown-freebsd-libgfortran5.tar.gz"
 [[MAGEMin]]
 arch = "x86_64"
-git-tree-sha1 = "462a6ca8a593a5fc5e5c1cc463ba3d63e9790323"
+git-tree-sha1 = "99428c79088b71138a602f0f72e91ef6f97fd3a9"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[MAGEMin.download]]
-    sha256 = "877253c69e1499d090976b09a7e77ac5d2e3ae52cbba14ed9a84149c7e89d50b"
-    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.0+0/MAGEMin.v2.1.0.x86_64-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "75c2cb63aa3c80ce963c7d421c3c8be086898e7148b52548143c32755aa1cd73"
+    url = "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.x86_64-w64-mingw32-libgfortran5.tar.gz"
